@@ -18,7 +18,7 @@ set -euo pipefail
 SCHEME="OnTrack (Release)"
 APP_NAME="OnTrack"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.1"
+SPARKLE_VERSION="2.10.1"
 GITHUB_REPO="memfrag/OnTrack"
 
 # --- Paths ---
